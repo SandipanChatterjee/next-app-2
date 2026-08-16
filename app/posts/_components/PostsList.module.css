@@ -1,0 +1,22 @@
+.container {
+  display: grid;
+  gap: 12px;
+  padding: 1.5rem;
+}
+
+.item {
+  padding: 12px;
+  border-radius: 6px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.link {
+  color: #0ea5e9;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
