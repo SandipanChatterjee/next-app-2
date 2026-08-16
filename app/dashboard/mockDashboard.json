@@ -1,0 +1,29 @@
+[
+  {
+    "id": "card-1",
+    "title": "Total Sales",
+    "value": "$112,430",
+    "change": "+4.2%",
+    "description": "Since last month",
+    "items": [
+      { "label": "Online", "value": "68%" },
+      { "label": "Retail", "value": "32%" }
+    ]
+  },
+  {
+    "id": "card-2",
+    "title": "Active Users",
+    "value": "8,421",
+    "change": "+1.8%",
+    "description": "Last 7 days",
+    "items": []
+  },
+  {
+    "id": "card-3",
+    "title": "New Signups",
+    "value": "1,024",
+    "change": "-0.9%",
+    "description": "Weekly",
+    "items": []
+  }
+]
